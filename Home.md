@@ -1,9 +1,6 @@
 Welcome to the sms-ai-helpers page!
 # SMSummarizer
 
-![bonzy](https://github.com/k0tix/sms-ai-helpers/assets/44757493/2b8cf4c5-6d07-4cb2-974f-7c57e5751419)
-
-
 ## How to enable and use this chrome extension:
 
 1. Download ([here](https://github.com/k0tix/sms-ai-helpers/releases/tag/0.0.1)) the release zip and unzip it
@@ -17,3 +14,5 @@ Welcome to the sms-ai-helpers page!
 9. SUMMARIZE YOUR TABS!
 10. ???
 11. Profit! (you will get a text message from our trustworthy background worker "SMSPena" with a summary of your tabs in a few minutes 😉)
+
+![bonzy](https://github.com/k0tix/sms-ai-helpers/assets/44757493/2b8cf4c5-6d07-4cb2-974f-7c57e5751419)

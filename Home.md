@@ -1,11 +1,8 @@
 Welcome to the sms-ai-helpers page!
 # SMSummarizer
 
-
-## How to enable and use this chrome extension:
-
 https://github.com/k0tix/sms-ai-helpers/assets/44757493/09e9ec06-eeb7-4aa9-bafb-1dcbb7b810fb
-
+## How to enable and use this chrome extension:
 
 1. Download ([here](https://github.com/k0tix/sms-ai-helpers/releases/tag/0.0.1)) the release zip and unzip it
 2. Open [chrome://extensions/](chrome://extensions/)
